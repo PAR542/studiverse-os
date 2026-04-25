@@ -1,0 +1,10 @@
+{
+  "buildCommand": "cd studiverse-web && npm ci && npm run build",
+  "outputDirectory": "studiverse-web/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
